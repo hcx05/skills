@@ -1,0 +1,42 @@
+{
+  "name": "hcx05-skills",
+  "owner": {
+    "name": "hcx05",
+    "url": "https://github.com/hcx05"
+  },
+  "metadata": {
+    "description": "hcx05 自己整理的 Claude Code skills 與 plugins。"
+  },
+  "plugins": [
+    {
+      "name": "pentest-mentor",
+      "source": "./claude/claude-pentest-assistant/plugins/pentest-mentor",
+      "description": "Socratic pentest mentor with loop-engineered state, discovery mode without writeups, and session recording into a first-person walkthrough.md."
+    },
+    {
+      "name": "htb-mentor",
+      "source": "./claude/htb-mentor",
+      "description": "Socratic mentoring system for HackTheBox players (舊版，已由 pentest-mentor 取代)."
+    },
+    {
+      "name": "evidence-grounded-planner",
+      "source": "./claude/evidence-grounded-planner",
+      "description": "Research-first, human-guided planning and decision support for complex projects."
+    },
+    {
+      "name": "jinyong-prose-style",
+      "source": "./claude/jinyong-prose-style",
+      "description": "撰寫、續寫、改寫或潤飾中文傳統武俠／仙俠小說正文。"
+    },
+    {
+      "name": "prose-quality-review",
+      "source": "./claude/prose-quality-review",
+      "description": "審閱、診斷中文小說正文的文筆品質，提出少量高影響修改意見。"
+    },
+    {
+      "name": "story-appeal-architect",
+      "source": "./claude/story-appeal-architect",
+      "description": "診斷並重構小說大綱、人物線與劇情節點，讓劇情更抓人。"
+    }
+  ]
+}
