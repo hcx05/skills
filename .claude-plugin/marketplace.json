@@ -14,9 +14,9 @@
       "description": "Socratic pentest mentor with loop-engineered state, discovery mode without writeups, and session recording into a first-person walkthrough.md."
     },
     {
-      "name": "htb-mentor",
-      "source": "./claude/htb-mentor",
-      "description": "Socratic mentoring system for HackTheBox players (舊版，已由 pentest-mentor 取代)."
+      "name": "code-mentor",
+      "source": "./claude/code-mentor",
+      "description": "引導式程式教學：講到機制層、給積木不給成品，透過實作看懂目標 code。"
     },
     {
       "name": "evidence-grounded-planner",

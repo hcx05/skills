@@ -1,0 +1,9 @@
+{
+  "name": "code-mentor",
+  "version": "1.0.0",
+  "description": "引導式程式教學：學習者丟範例或目標 code，透過自己實作把它看懂（常帶 whitebox／資安審計目的）。講到機制層、給積木不給成品、實際執行測試並誠實回報。",
+  "author": {
+    "name": "hcx05",
+    "url": "https://github.com/hcx05"
+  }
+}

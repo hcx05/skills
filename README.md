@@ -7,7 +7,7 @@ skills/
 ├── .claude-plugin/marketplace.json   # 讓整個 repo 可當 Claude Code plugin marketplace 安裝
 └── claude/                           # Claude Code skills / plugins
     ├── claude-pentest-assistant/     # pentest-mentor（原 hcx05/claude-pentest-assistant）
-    ├── htb-mentor/
+    ├── code-mentor/
     ├── evidence-grounded-planner/
     ├── jinyong-prose-style/
     ├── prose-quality-review/

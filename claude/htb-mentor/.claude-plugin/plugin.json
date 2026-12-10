@@ -1,9 +1,0 @@
-{
-  "name": "htb-mentor",
-  "description": "Socratic mentoring system for HackTheBox players. This skill should be used when users request help with HackTheBox challenges using patterns like \"/htb [box-name]\" or \"help me with [box-name] on HackTheBox\". The skill fetches complete writeups, understands the full solution path, and guides players through Socratic questioning without giving direct answers.",
-  "version": "1.0.0",
-  "author": {
-    "name": "hcx05",
-    "url": "https://github.com/hcx05"
-  }
-}
