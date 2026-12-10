@@ -37,6 +37,20 @@
       "name": "story-appeal-architect",
       "source": "./claude/story-appeal-architect",
       "description": "診斷並重構小說大綱、人物線與劇情節點，讓劇情更抓人。"
+    },
+    {
+      "name": "caveman",
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman"
+      },
+      "description": "第三方（Julius Brussee）：Ultra-compressed communication mode. 直接從上游 repo 安裝，本 repo 不收原始碼。",
+      "author": {
+        "name": "Julius Brussee",
+        "url": "https://github.com/JuliusBrussee"
+      },
+      "homepage": "https://github.com/JuliusBrussee/caveman",
+      "license": "Apache-2.0"
     }
   ]
 }

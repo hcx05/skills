@@ -23,4 +23,4 @@ claude plugin marketplace add hcx05/skills
 claude plugin install pentest-mentor@hcx05-skills
 ```
 
-其他 plugin 把 `pentest-mentor` 換成對應名稱即可。
+其他 plugin 把 `pentest-mentor` 換成對應名稱即可。第三方 plugin（caveman 等）的安裝方式見 [`claude/README.md`](claude/README.md)。
