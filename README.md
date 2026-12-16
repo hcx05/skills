@@ -10,6 +10,7 @@ skills/
     ├── code-mentor/
     ├── evidence-grounded-planner/
     ├── jinyong-prose-style/
+    ├── memory/                       # 從 claude.ai 匯出的記憶
     ├── prose-quality-review/
     └── story-appeal-architect/
 ```
